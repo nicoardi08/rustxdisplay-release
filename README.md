@@ -5,6 +5,8 @@
   <p>
     <a href="https://github.com/nicoardi08/rustxdisplay-release/releases"><strong>Download Latest Release</strong></a>
     &nbsp;&middot;&nbsp;
+    <a href="https://play.google.com/store/apps/details?id=com.na.rustxdisplay"><strong>Google Play (Android)</strong></a>
+    &nbsp;&middot;&nbsp;
     <a href="#how-to-set-up--use">How to Set Up</a>
     &nbsp;&middot;&nbsp;
     <a href="#screenshots">Screenshots</a>
@@ -21,7 +23,7 @@
 
 ## Download Installer
 
-Get the latest Windows desktop binaries and SHA-256 checksums on the **[Releases](https://github.com/nicoardi08/rustxdisplay-release/releases)** page. Every Windows package is self-contained and bundles `RustXDisplay.exe`, Google ADB `platform-tools`, and the optional built-in `VoxelForgeVDD` virtual screen driver. Install the Android companion app from **Google Play**.
+Get the latest Windows desktop binaries and SHA-256 checksums on the **[Releases](https://github.com/nicoardi08/rustxdisplay-release/releases)** page. Every Windows package is self-contained and bundles `RustXDisplay.exe`, Google ADB `platform-tools`, and the optional built-in `VoxelForgeVDD` virtual screen driver. Install the Android companion app from **[Google Play](https://play.google.com/store/apps/details?id=com.na.rustxdisplay)**.
 
 | Package | Platform | Best For |
 | :--- | :--- | :--- |
@@ -81,7 +83,7 @@ Get the latest Windows desktop binaries and SHA-256 checksums on the **[Releases
 ### Step 2: Connect Your Android Phone
 1. On your phone, open **Settings -> About phone** and tap **Build number** 7 times to unlock **Developer options**.
 2. Open **Settings -> System -> Developer options** and turn on **USB debugging**.
-3. Install **RustXDisplay** on your phone from **Google Play**.
+3. Install **RustXDisplay** on your phone from **[Google Play](https://play.google.com/store/apps/details?id=com.na.rustxdisplay)**.
 4. Plug your phone into your PC using a USB data cable and tap **Allow** on the USB debugging prompt.
 5. Open **RustXDisplay** on your phone (or click **Open Phone App** in the Windows app's **Android Phone (USB)** panel once your phone appears as connected).
 
