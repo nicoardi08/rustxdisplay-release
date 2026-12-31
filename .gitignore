@@ -1,0 +1,30 @@
+# Never commit release binaries into Git history; attach them to GitHub Releases instead.
+release-uploads/
+dist/
+*.exe
+*.msi
+*.zip
+*.7z
+*.apk
+*.aab
+*.so
+*.dll
+*.sys
+*.cat
+*.cer
+
+# Never commit signing keys, credentials, or local config
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+keystore.properties
+admob.properties
+local.properties
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
